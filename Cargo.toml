@@ -223,9 +223,9 @@ sea-orm = { version = "2.0.4" }
 sea-orm-migration = { version = "2.0.4" }
 
 # DB - Diesel
-diesel = { version = "2.3.9" }
-diesel-async = { version = "0.9.0" }
-diesel_migrations = { version = "2.3.0" }
+diesel = { version = "2.4.1" }
+diesel-async = { version = "0.10.1" }
+diesel_migrations = { version = "2.4.0" }
 r2d2 = { version = "0.8.4" }
 
 # Email
@@ -237,7 +237,7 @@ clap = { version = "4.3.0", features = ["derive"] }
 tabled = { version = "0.22.0" }
 
 # Auth
-jsonwebtoken = { version = "11.1.0" }
+jsonwebtoken = { version = "12.0.0" }
 
 # gRPC
 tonic = { version = "0.14.2" }
@@ -262,8 +262,8 @@ sqlx = { version = "0.9.0", features = ["postgres"] }
 
 # Testing
 insta = { version = "1.39.0", features = ["toml", "filters"] }
-rstest = { version = "0.28.0", default-features = false }
-testcontainers-modules = { version = "0.15.0" }
+rstest = { version = "0.29.1", default-features = false }
+testcontainers-modules = { version = "0.16.0" }
 mockall = "0.15.0"
 tower-util = "0.3.1"
 
@@ -285,13 +285,13 @@ futures-core = "0.3.31"
 byte-unit = { version = "5.0.0", features = ["serde"] }
 convert_case = "0.12.0"
 const_format = "0.2.33"
-num-traits = "0.2.18"
+num-traits = "0.2.19"
 validator = { version = "0.21.0", features = ["derive"] }
 cfg-if = "1.0.0"
 vergen = { version = "10.0.3" }
 vergen-gitcl = { version = "10.0.3" }
 reqwest = { version = "0.13.1", default-features = false, features = ["rustls", "charset", "http2"] }
-itertools = "0.15.0"
+itertools = "0.16.0"
 cargo-manifest = "0.21.0"
 bon = "3.9.3"
 rand = "0.10.1"
@@ -299,7 +299,7 @@ thiserror = "2.0.18"
 uuid = { version = "1.27.0", features = ["v4", "serde"] }
 chrono = { version = "0.4.40", features = ["serde"] }
 async-trait = "0.1.89"
-regex = "1.12.3"
+regex = "1.13.0"
 cron = { version = "0.17.0", features = ["serde"] }
 log = "0.4.27"
 derive_more = "2.0.0"

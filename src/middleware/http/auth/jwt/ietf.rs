@@ -128,7 +128,7 @@ mod tests {
         let token = encode(
             &Header::default(),
             &claims,
-            &EncodingKey::from_secret(TEST_JWT_SECRET.as_ref()),
+            &EncodingKey::from_secret(TEST_JWT_SECRET.as_ref()).unwrap(),
         )
         .unwrap();
         (claims, token)

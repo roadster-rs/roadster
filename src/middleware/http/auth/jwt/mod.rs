@@ -209,7 +209,7 @@ where
     }
     let token_data: TokenData<C> = decode(
         token,
-        &DecodingKey::from_secret(jwt_secret.as_ref()),
+        &DecodingKey::from_secret(jwt_secret.as_ref())?,
         &validation,
     )?;
     Ok(token_data)
@@ -471,7 +471,8 @@ mod tests {
         jsonwebtoken::encode(
             &Header::default(),
             &claims,
-            &jsonwebtoken::EncodingKey::from_secret(context.config().auth.jwt.secret.as_ref()),
+            &jsonwebtoken::EncodingKey::from_secret(context.config().auth.jwt.secret.as_ref())
+                .unwrap(),
         )
         .unwrap()
     }
