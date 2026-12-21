@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.0-alpha.10](https://github.com/roadster-rs/roadster/compare/roadster-v0.9.0-alpha.9...roadster-v0.9.0-alpha.10) - 2026-12-21
+
+### Other
+
+- Update dependencies ([#986](https://github.com/roadster-rs/roadster/pull/986))
+
 ## [0.9.0-alpha.9](https://github.com/roadster-rs/roadster/compare/roadster-v0.9.0-alpha.8...roadster-v0.9.0-alpha.9) - 2026-11-04
 
 ### Added
