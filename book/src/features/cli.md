@@ -30,7 +30,7 @@ for the top-level command struct. This is what allows Roadster to invoke your cu
 
 ```text
 $> ROADSTER__ENVIRONMENT=dev cargo run -- -h
-A "Batteries Included" web framework for rust designed to get you moving fast.
+A handcrafted web framework for rust designed to get you moving fast.
 
 CLI example: Commands specific to managing the `cli-example` app are provided in the CLI as well. Subcommands not listed under the `roadster` subcommand are specific to `cli-example`
 
