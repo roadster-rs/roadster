@@ -63,7 +63,7 @@ coverage-tests: coverage-clean
 coverage: coverage-tests
     # Generate and open an HTML coverage report
     cargo +nightly llvm-cov report --lcov --output-path ./target/llvm-cov-target/debug/lcov.info
-    genhtml -o ./target/llvm-cov-target/debug/coverage/ --show-details --highlight --ignore-errors source --legend ./target/llvm-cov-target/debug/lcov.info
+    genhtml -o ./target/llvm-cov-target/debug/coverage/ --legend ./target/llvm-cov-target/debug/lcov.info
 
 open_cmd := if os() == "macos" { "open" } else { "xdg-open" }
 
