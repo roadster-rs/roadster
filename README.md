@@ -11,7 +11,7 @@
 [![Book](https://github.com/roadster-rs/roadster/actions/workflows/book.yml/badge.svg)](https://github.com/roadster-rs/roadster/actions/workflows/book.yml)
 [![dependency status](https://deps.rs/crate/roadster/latest/status.svg)](https://deps.rs/crate/roadster/)
 
-A "Batteries Included" web framework for rust designed to get you moving fast 🏎️. Inspired by other fully-featured
+A handcrafted web framework for rust designed to get you moving fast 🏎️. Inspired by other fully-featured
 frameworks such
 as [Rails](https://rubyonrails.org/), [Django](https://www.djangoproject.com/), [Laravel](https://laravel.com/),
 and [Loco](https://github.com/loco-rs/loco).
@@ -50,8 +50,8 @@ and [Loco](https://github.com/loco-rs/loco).
   using OpenTelemetry (requires the `otel` feature).
 - Health checks to ensure the app's external dependencies are healthy
 - Pre-built migrations for common DB tables, e.g. `user` (requires the `db-sea-orm` feature)
-- Support for auto-updating timestamp columns, e.g. `updated_at`, when updating DB rows (Postgres only currently) (
-  requires the `db-sea-orm` feature)
+- Support for auto-updating timestamp columns, e.g. `updated_at`, when updating DB rows (Postgres only currently)
+  (requires the `db-sea-orm` feature)
 
 A full list of features and their documentation can also be found in the [Roadster book](https://roadster.dev).
 
@@ -128,9 +128,11 @@ Navigate to http://localhost:3000/api/_docs to explore the app's OpenAPI playgro
 
 Currently, Roadster is focused on back-end API development with Rust. We leave it to the consumer to decide how they
 prefer to add a front-end, e.g., using an established JS/TS
-framework ([React](https://react.dev/) / [Next](https://nextjs.org/) / [Vue](https://vuejs.org/) / [Svelte](https://svelte.dev/) / [Solid](https://www.solidjs.com/)
+framework
+([React](https://react.dev/) / [Next](https://nextjs.org/) / [Vue](https://vuejs.org/) / [Svelte](https://svelte.dev/) / [Solid](https://www.solidjs.com/)
 / etc) or using a Rust front-end
-framework ([Leptos](https://github.com/leptos-rs/leptos) / [Yew](https://github.com/yewstack/yew) / [Perseus](https://github.com/framesurge/perseus/) / [Sycamore](https://github.com/sycamore-rs/sycamore)
+framework
+([Leptos](https://github.com/leptos-rs/leptos) / [Yew](https://github.com/yewstack/yew) / [Perseus](https://github.com/framesurge/perseus/) / [Sycamore](https://github.com/sycamore-rs/sycamore)
 / etc). That said, we do have some examples of how to use Roadster with some these frameworks.
 
 ## Examples
